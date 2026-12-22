@@ -1,0 +1,33 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn 3D Spoked Wheels",
+    "description": "3D Spoked Wheel Shield & 128x PBR (MIT)",
+    "uuid": "50c100df-e6dc-50d6-881d-e372863b8f48",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "description": "3D Wheels",
+      "uuid": "285949d4-bcc6-5c94-8824-a879b1fc8945",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}
